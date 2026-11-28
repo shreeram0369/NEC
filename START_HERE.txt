@@ -1,0 +1,104 @@
+NEC COMPUTER ENGINEERING: INTERACTIVE STUDY SYSTEM
+
+START
+Open index.html in Chrome, Safari, Firefox or another modern browser.
+No installation, server, account or Internet connection is needed for studying.
+The quiz and guide were functionally checked in Chrome. External reference links
+need Internet access.
+
+WHAT IS INCLUDED
+- Electrical fundamentals: 43 beginner explanations in six learning stages.
+  Each includes plain-language meanings, formulas or rules, units, examples,
+  common confusions, memory tips and related MCQs. Search and check off concepts.
+- Proper equations throughout the quizzes and guide, using bundled offline KaTeX.
+  Stacked fractions, roots, Greek letters and subscripts render without a CDN.
+- An interactive ideal DC circuit example for voltage, resistance, current and power.
+- All 512 existing practice questions, keeping their PDF question IDs.
+- 60 syllabus-topic sets, with 8 or 12 questions per full set.
+- The 192 priority questions, available by topic and in daily practice blocks.
+- A complete Day 1 through Day 10 study guide with formulas, facts, traps,
+  recall prompts, linked questions and completion checklists.
+- Mixed drills A and B: 80 questions each, split into four 20-question blocks.
+  These reuse nonpriority bank questions; they are not 160 additional questions.
+- Immediate feedback, correct answers, reasoning and 512 question-specific tips.
+- Detailed explanations for all 1,536 wrong options, linked to your selected choice.
+- Step-by-step lessons, memory aids, common traps, exam cues and option comparisons.
+- A Write my takeaway shortcut; correct answers offer an expandable full lesson.
+- Scores, resumable attempts, shuffle preferences, bookmarks, personal notes,
+  unsure flags, mistake repair and spaced review.
+
+A USEFUL DAILY ROUTINE
+New to electrical engineering? Open Electrical_Fundamentals.html first. Start
+with stages 1 to 3, then continue with AC, components and amplifiers. Electrical
+quiz questions link to the specific explanations under Learn this from the basics.
+
+1. Open the 10-day guide and study today's topic notes.
+2. Try closed-notes recall before revealing the answer.
+3. Do the priority blocks, then full topic sets if time permits.
+4. For each wrong answer, read why your choice fails, then work through the steps.
+   Use Write my takeaway to record the rule you missed in your own words.
+5. Return to the Review room after a break. It can select up to 24 questions
+   from latest mistakes, unsure answers, due review, saved items or unseen items.
+6. Tick your study checklist after completing the work.
+
+HOW SCORING WORKS
+Select one option and press Check answer. The answer locks for that attempt.
+Only checked responses affect the score. Repeated clicks do not add marks.
+A restart creates a fresh attempt while retaining your learning history.
+Question and option shuffling use stable IDs, so the correct answer stays correct.
+The final score is correct answers / questions in that attempt.
+Overview accuracy includes all attempts, including retakes. Unique coverage is
+shown separately. These practice scores are not an exam-result prediction.
+
+MISTAKES AND SPACED REVIEW
+The latest wrong response places a question in the mistake list. A later correct
+response removes it from that list, but its earlier attempts remain in history.
+Wrong responses become due after 10 minutes. Correct response streaks schedule
+review after 1, 3 and 7 days. You may review sooner whenever useful.
+Saved and unsure flags stay until you clear them. A review batch does not change
+its membership while you are working through it.
+
+SAVE AND MOVE YOUR PROGRESS
+Progress saves in this browser for this index.html location. It does not sync
+between devices or browsers. Browser settings may block storage for local files;
+the app displays a notice if saving fails.
+Use Export progress regularly. Import the resulting JSON backup on another
+browser or device. Import replaces that browser's current progress after a prompt.
+Export before moving/renaming the folder or clearing browser data.
+Use the same index.html location for your daily study.
+
+FILES
+index.html                      Complete self-contained study application.
+Electrical_Fundamentals.html    Shortcut to the beginner electrical reference.
+10_Day_Study_Guide.html          Shortcut opening day 1 of the same application.
+sets/Set_1_1.html ... Set_10_6.html
+                                Individual topic launch files sharing progress.
+question-data.json              Structured question, feedback, guide and source export.
+ACCURACY_REPORT.md              Review scope, clarifications and check results.
+validation-report.json          Machine-readable summary of validation.
+MATH_AND_ELECTRICAL_REVIEW.md    Math and beginner-reference update checks.
+LEARNING_FEEDBACK_REVIEW.md     Detailed-feedback update and verification scope.
+KaTeX-LICENSE.txt               Bundled math-renderer license.
+
+Keep the set and guide launch files with index.html in the supplied layout.
+The application itself has all data, styles and logic embedded in index.html.
+The ZIP also includes the two earlier PDFs beside the NEC_Interactive folder,
+so the app's optional PDF links work after extracting the complete ZIP.
+
+EVIDENCE AND PRIORITY
+Use Sources & accuracy inside the app for reference links, observed pattern
+notes and ambiguities in the source papers. Public reconstructed sets are not
+authenticated official past examinations. Priority selection is an analysis of
+syllabus coverage, observed analogues and fundamental MCQ-friendly concepts.
+It does not guarantee that a particular question will appear.
+
+HTML REVIEW CHANGES
+Q108, Q115, Q126, Q129, Q292, Q294 and Q313 have clearer wording or explanations.
+The earlier PDFs were retained. Prefer the HTML wording for these items.
+No answer key was changed, no question ID was dropped, and all 192 priority
+flags are retained. See ACCURACY_REPORT.md for the exact clarifications.
+
+LOADING THE LATEST UPDATE
+Refresh an already-open page to load the update. Use the same index.html path
+to retain your existing progress. No Python server is needed: the complete app,
+including equations and fonts, runs directly in a modern browser.
